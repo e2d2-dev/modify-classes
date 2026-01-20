@@ -1,0 +1,13 @@
+{
+	"name": "e2d2-dev/modify-classes",
+	"description": "",
+	"type": "library",
+	"license": "MIT",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"Betta\\ModifyClasses\\": "src/"
+		}
+	},
+	"minimum-stability": "stable"
+}
